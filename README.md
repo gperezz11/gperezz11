@@ -1,46 +1,100 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Greiberth%20Pérez&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Greiberth%20Perez&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
 </div>
 
 <div align="center">
   
-### 💻 Software Developer | 🤖 AI Agent Creator | ⚡ n8n Automation Specialist
+### 💻 Software Developer | 🔌 MCP Servers | ⚡ n8n Automation Specialist
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/greiberth-py/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gperezz11/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-greiberthperez.dev-111111?style=for-the-badge&logo=astro&logoColor=white)](https://greiberthperez.dev)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre Mí
+## 👨‍💻 About Me
 
 ```python
 class GreiberthPerez:
     def __init__(self):
-        self.name = "Greiberth Pérez"
+        self.name = "Greiberth Perez"
         self.role = "Software Developer & AI Automation Specialist"
         self.languages = ["Python", "JavaScript"]
         self.specialties = {
             "backend": ["Django"],
-            "automation": ["n8n", "Workflow Automation"],
-            "ai": ["AI Agents", "OpenAI API"],
+            "automation": ["n8n", "Workflow Automation", "Webhooks & APIs"],
+            "ai": ["AI Agents", "MCP Servers", "OpenAI API"],
+            "web": ["Astro", "Technical SEO"],
             "analytics": ["Power BI", "Data Visualization"]
         }
         self.mindset = "Building intelligent solutions that work autonomously"
+        self.portfolio = "https://greiberthperez.dev"
     
     def say_hi(self):
-        print("🤖 Transformando ideas")
+        print("🤖 Turning ideas into systems")
 
 me = GreiberthPerez()
 me.say_hi()
 ```
 
-Soy un desarrollador apasionado por crear soluciones tecnológicas robustas y escalables. Especializado en desarrollo backend con Python, automatización de procesos con n8n, y creación de agentes inteligentes con IA. Mi enfoque combina análisis de datos avanzados en Power BI con la potencia de la inteligencia artificial para construir sistemas que trabajan de forma autónoma. Siempre en busca de nuevos desafíos que impulsen mi crecimiento profesional.
+I'm a developer who enjoys building robust, scalable software. I focus on backend development with Python, process automation with n8n and AI agents. My approach combines advanced data analysis in Power BI with artificial intelligence to build systems that run on their own. Always looking for new challenges that help me grow.
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### 🔌 MCP for Bitrix24
+MCP server that connects AI assistants to the Bitrix24 CRM.
+
+- **2.5M+** calls processed
+- **600+** CRMs connected
+- **1,500+** active connections
+
+[mcp.hubtool.net](https://mcp.hubtool.net/)
+
+</td>
+<td width="33%" valign="top">
+
+#### ⚡ Automation with n8n
+Production workflows connecting CRMs, webhooks and APIs.
+
+- **40+** automations in production
+
+</td>
+<td width="33%" valign="top">
+
+#### 🔎 Technical SEO
+Fan community forum optimized for search engines.
+
+- **~86K** visitors from search engines in 30 days
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏅 Hackathons
+
+<div align="center">
+
+| Hackathon | Result |
+|:---|:---:|
+| 🎰 **CIRSA** · [repo](https://github.com/gperezz11/CirsaHackathon) | 🥇 **1st place** |
+| 🏦 **CaixaTech** · [repo](https://github.com/gperezz11/nuwehack-terraform-cloud-tasker) | 🏆 **Podium** |
+| ⚡ **Schneider Electric** · [repo](https://github.com/gperezz11/hackathon_schneider) | 🥉 **3rd place** |
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
 
 <table>
 <tr>
@@ -62,6 +116,7 @@ Soy un desarrollador apasionado por crear soluciones tecnológicas robustas y es
   
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 </div>
@@ -73,6 +128,7 @@ Soy un desarrollador apasionado por crear soluciones tecnológicas robustas y es
 <div align="center">
   
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
@@ -97,11 +153,11 @@ Soy un desarrollador apasionado por crear soluciones tecnológicas robustas y es
 
 ---
 
-## 🤖 Especialización en IA y Automatización
+## 🤖 AI & Automation
 
 <div align="center">
 
-### 🎯 Lo que puedo construir
+### 🎯 What I Build
 
 </div>
 
@@ -109,49 +165,31 @@ Soy un desarrollador apasionado por crear soluciones tecnológicas robustas y es
 <tr>
 <td width="50%">
 
-#### 🔮 Agentes de IA
-- ✨ Agentes conversacionales inteligentes
-- 🧠 Sistemas RAG para búsqueda semántica
+#### 🔮 AI Agents
+- 🔌 MCP servers connecting AI to CRMs
+- ✨ Smart conversational agents
+- 🧠 RAG systems for semantic search
 - 🔗 Multi-agent workflows
-- 💬 Chatbots con memoria contextual
-- 📚 Procesamiento de documentos con IA
+- 💬 Chatbots with contextual memory
+- 📚 AI document processing
 
 </td>
 <td width="50%">
 
-#### ⚡ Automatización con n8n
-- 🔄 Workflows complejos sin código
-- 🌐 Integración de +350 servicios
-- 📧 Automatización de emails y notificaciones
-- 🔔 Triggers inteligentes y webhooks
+#### ⚡ n8n Automation
+- 🔄 Complex no-code workflows
+- 🌐 Integrations with 350+ services
+- 📧 Email and notification automation
+- 🔔 Smart triggers and webhooks
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-```mermaid
-graph LR
-    A[Usuario] -->|Pregunta| B[AI Agent]
-    B -->|Procesa| C[Chain]
-    C -->|Consulta| D[Vector DB]
-    D -->|Contexto| C
-    C -->|Genera| E[Respuesta]
-    E -->|n8n Workflow| F[Automatización]
-    F -->|Notifica| A
-```
-
-</div>
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gperezz11&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gperezz11&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
+## 📊 GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=gperezz11&theme=tokyonight" alt="GitHub Streak"/>
@@ -159,21 +197,22 @@ graph LR
 
 ---
 
-## 🎯 Enfoque Actual
+## 🎯 Current Focus
 
 ```yaml
 learning:
-  - "Creación de agentes autónomos con n8n y OpenAI"
-  - "Automatización avanzada de workflows con n8n"
-  - "Arquitecturas de microservicios Django"
-  - "Integración de AI en aplicaciones Django"
-  - "Dashboards interactivos con Power BI"
+  - "Building autonomous agents with n8n and OpenAI"
+  - "Advanced workflow automation with n8n"
+  - "Django microservice architectures"
+  - "AI integration in Django apps"
+  - "Interactive Power BI dashboards"
 
 building:
-  - "🤖 Agentes de IA conversacionales"
-  - "⚡ Automatizaciones inteligentes con n8n"
-  - "📊 Pipelines de análisis de datos"
-  - "🔗 APIs RESTful escalables"
+  - "🔌 MCP servers for Bitrix24"
+  - "🤖 Conversational AI agents"
+  - "⚡ Smart automations with n8n"
+  - "📊 Data analysis pipelines"
+  - "🔗 Scalable RESTful APIs"
 
 exploring:
   - "RAG (Retrieval-Augmented Generation)"
@@ -184,7 +223,7 @@ exploring:
 
 ---
 
-## 🏆 Áreas de Especialización
+## 🏆 Areas of Expertise
 
 <div align="center">
 
@@ -198,26 +237,26 @@ exploring:
 
 ---
 
-## 💡 Filosofía de Trabajo
+## 💡 How I Work
 
-> "El único límite está en tu mente. La IA no reemplaza humanos, potencia su creatividad."
+> "The only limit is in your mind. AI doesn't replace people, it amplifies their creativity."
 
-🔹 **Automatización Inteligente** - Si una máquina puede hacerlo, debe hacerlo  
-🔹 **Código limpio y mantenible** - Escribo para humanos, ejecuto para máquinas  
-🔹 **Aprendizaje continuo** - La IA evoluciona, yo también  
-🔹 **Soluciones escalables** - Pensando en el futuro desde el día uno  
-🔹 **Innovation-driven** - Convirtiendo ideas complejas en sistemas autónomos  
+🔹 **Smart Automation** - If a machine can do it, it should  
+🔹 **Clean, maintainable code** - Written for humans, run by machines  
+🔹 **Continuous learning** - AI evolves, so do I  
+🔹 **Scalable solutions** - Thinking ahead from day one  
+🔹 **Innovation-driven** - Turning complex ideas into autonomous systems  
 
 ---
 
-## 📫 Conectemos
+## 📫 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/greiberth-py/)
-[![Email](https://img.shields.io/badge/Email-Contactar-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-email@ejemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/greiberth-py/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=astro&logoColor=white)](https://greiberthperez.dev)
 
-**¿Tienes un proyecto interesante? ¡Hablemos!** 🚀
+**Got an interesting project? Let's talk!** 🚀
 
 </div>
 
@@ -231,6 +270,6 @@ exploring:
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
-**Made with 💙 by [Greiberth Pérez](https://github.com/gperezz11)**
+**Made with 💙 by [Greiberth Perez](https://greiberthperez.dev)**
 
 </div>
